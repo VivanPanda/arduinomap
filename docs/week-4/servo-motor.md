@@ -17,7 +17,7 @@ A servo motor is a type of motor which can be used to introduce motion into our 
 
 ## How it works
 
-Servo motors usually have an arm which can turn between 0 and 180 degress. We can program our servo using the Arduino IDE to make it turn to a specified angle. 
+Servo motors usually have an arm which can turn between 0 and 180 degrees. We can program our servo using the Arduino IDE to make it turn to a specified angle. 
 
 Servos are "all in one", which means they contain the motor, motor driver, etc all in one. This means that we do not need to connect additional hardware to them.
 
@@ -115,3 +115,4 @@ void loop() {
 This section includes links to help you dive deeper into the topics from this lesson. It's optional, so don't worry if you choose to skip it.
 
 - [Servo Motor Basics](https://docs.arduino.cc/learn/electronics/servo-motors/) from the Arduino Docs is a great read.
+- [How strong is your servo?](https://abdumutalipabay0.github.io/itwalks/test-your-servo.html) shows how to find out with a stick and a bottle of water. Do this before you build something that your servo has to lift.
